@@ -9,7 +9,7 @@ export default defineConfig({
     tailwindcss()
   ],
   // adding the base repo name 
-  base: '/decor/',
+  base: '/',
   // adding the servers
   server: {
     allowedHosts: ['climate-anime-pulse.ngrok-free.dev'],
