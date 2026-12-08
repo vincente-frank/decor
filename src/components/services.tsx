@@ -41,7 +41,7 @@ const Services = () => {
             py-6 md:py-12 '>
                 {/* right div */}
                 <div className=' '>
-                    <img src="/deisa21.webp" alt=""
+                    <img src="deisa21.webp" alt=""
                     className='rounded-[1rem] w-full object-cover
                     object-center aspect-square md:h-[22rem] ' />
                 </div>
