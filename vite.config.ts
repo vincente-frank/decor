@@ -8,8 +8,8 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  // adding the base repo name 
-  base: '/',
+  // GitHub Pages serves this project from /decor/.
+  base: '/decor/',
   // adding the servers
   server: {
     allowedHosts: ['climate-anime-pulse.ngrok-free.dev'],
