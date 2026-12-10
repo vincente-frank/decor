@@ -9,7 +9,7 @@ export default defineConfig({
     tailwindcss()
   ],
   // GitHub Pages serves this project from /decor/.
-  base: '/decor/',
+  base: 'decor/',
   // adding the servers
   server: {
     allowedHosts: ['climate-anime-pulse.ngrok-free.dev'],
