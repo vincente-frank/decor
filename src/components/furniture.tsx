@@ -9,7 +9,7 @@ const Furniture = () => {
     <div>
         {/* furniture section */}
         <section id='furniture'
-        className='bg-[url("/deisa5.webp")] min-h-screen h-auto
+        className='bg-[url("/product-table.webp")] min-h-screen h-auto
         bg-cover bg-center bg-fixed relative panel '>
             {/* the overlay */}
             <div className='absolute inset-0 bg-gradient-to-b from-white

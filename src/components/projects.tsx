@@ -28,7 +28,7 @@ const Projects = () => {
             <div className='pt-12 grid grid-cols-1 items-center
             justify-center md:grid-cols-3 gap-6 child '>
                 {/* living */}
-                <div className='h-[30rem] bg-[url("/deisa8.webp")] rounded-[1rem]
+                <div className='h-[30rem] bg-[url("/living.webp")] rounded-[1rem]
                 bg-cover bg-center relative md:col-span-2 cursor-pointer child'>
                     {/* overlay */}
                     <div className='absolute inset-0 bg-gradient-to-t from-black/80
@@ -43,7 +43,7 @@ const Projects = () => {
                     </div>
                 </div>
                 {/* bedroom */}
-                <div className='h-[30rem] bg-[url("/deisa4.webp")] rounded-[1rem]
+                <div className='h-[30rem] bg-[url("/bedroom.webp")] rounded-[1rem]
                 bg-cover bg-center relative cursor-pointer child '>
                     {/* overlay */}
                     <div className='absolute inset-0 bg-gradient-to-t from-black/80
@@ -58,7 +58,7 @@ const Projects = () => {
                     </div>
                 </div>
                 {/* kitchen */}
-                <div className='h-[30rem] bg-[url("/deisa7.webp")] rounded-[1rem]
+                <div className='h-[30rem] bg-[url("/kitchen.webp")] rounded-[1rem]
                 bg-cover bg-center relative cursor-pointer child '>
                     {/* overlay */}
                     <div className='absolute inset-0 bg-gradient-to-t from-black/80
@@ -73,7 +73,7 @@ const Projects = () => {
                     </div>
                 </div>
                 {/* hero */}
-                <div className='h-[30rem] bg-[url("/deisa11.webp")] rounded-[1rem]
+                <div className='h-[30rem] bg-[url("/hero.webp")] rounded-[1rem]
                 bg-cover bg-center relative cursor-pointer child '>
                     {/* overlay */}
                     <div className='absolute inset-0 bg-gradient-to-t from-black/80
@@ -88,7 +88,7 @@ const Projects = () => {
                     </div>
                 </div>
                 {/* driven */}
-                <div className='h-[30rem] bg-[url("/deisa17.webp")] rounded-[1rem]
+                <div className='h-[30rem] bg-[url("/driven.webp")] rounded-[1rem]
                 bg-cover bg-center relative cursor-pointer child '>
                     {/* overlay */}
                     <div className='absolute inset-0 bg-gradient-to-t from-black/80

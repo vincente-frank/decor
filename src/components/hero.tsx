@@ -11,7 +11,7 @@ const Hero = () => {
     <div>
     {/* the hero section */}
     <section id='home'
-    className='bg-[url("/deisa-hero.webp")] bg-cover bg-center
+    className='bg-[url("/kitchen.webp")] bg-cover bg-center
     bg-fixed min-h-screen h-auto hero relative p-6 ' >
         {/* the overlay */}
         <div className='absolute inset-0 bg-gradient-to-b from-transparent

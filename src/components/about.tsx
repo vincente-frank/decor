@@ -32,8 +32,8 @@ const About = () => {
             <div className='pt-12 grid items-start grid-cols-1 md:grid-cols-2
             gap-x-40'>
                 {/* image container */}
-                <div className='bg-[url("/deisa4.webp")] bg-cover md:bg-fixed
-                h-[30rem] rounded py-6 bg-left md:bg-center relative
+                <div className='bg-[url("/brand-craft.webp")] bg-cover md:bg-fixed
+                h-[30rem] rounded py-6 bg-left bg-right md:bg-center relative
                 md:bg-[url("/bedroom.webp")] '>
                     {/* the white overlay ie top */}
                     <div className='absolute inset-0 bg-gradient-to-b from-white

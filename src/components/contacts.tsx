@@ -10,7 +10,7 @@ const Contacts = () => {
     <div>
         {/* contact form section */}
         <section id = "contacts"
-        className='bg-[url("/deisa4.webp")] bg-cover bg-center panel
+        className='bg-[url("/morph-bg.webp")] bg-cover bg-center panel
         min-h-screen h-auto px-6 pt-6 pb-32 relative' >
             <div className='absolute inset-0 bg-gradient-to-b from-black
             via-transparent to-black/80 backdrop-blur-3xl '></div>
