@@ -17,7 +17,7 @@ const NavigationComponent = () => {
             <div>
                 <h1 className="font-zen font-black capitalize
                 tracking-wide text-[white] saturate-200 ">
-                    deisa homes
+                    home decor
                 </h1>
             </div>
             {/* icons */}
@@ -64,7 +64,7 @@ const NavigationComponent = () => {
             <div>
                 <h1 className="font-zen font-black capitalize
                 tracking-wide text-white saturate-200 ">
-                    deisa homes
+                    home decor
                 </h1>
             </div>
             {/* navigation */}

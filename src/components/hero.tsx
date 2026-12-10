@@ -24,8 +24,8 @@ const Hero = () => {
                 <h1 className='font-lavish text-[5rem] lowercase tracking-widest
                 leading-[4.5rem] text-[burlywood] saturate-200 pb-4 font-bold
                 pt-18 md:pt-22 '>
-                    <span className='inline-block deisa'>deisa</span> <br />
-                    <span className='inline-block pl-8 homes'>homes</span>
+                    <span className='inline-block deisa'>home</span> <br />
+                    <span className='inline-block pl-8 homes'>decor</span>
                 </h1>
                 {/* the description or sub headlines */}
                 <p className='text-xl font-kalam leading-[2.2rem] text-white md:pt-4

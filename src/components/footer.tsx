@@ -60,19 +60,20 @@ const Footer = () => {
                 <p className='text-[burlywood] font-zen tracking-[.3rem]
                 md:hidden pt-20 text-center text-[3.5rem] font-black '
                 >
-                    <span>deisa</span> <br />
+                    <span>home</span> <br />
                     <span className='bg-clip-text bg-gradient-to-t from-transparent
                     to-white/40 text-transparent saturate-200 '
-                    >&nbsp;homes</span>
+                    >&nbsp;decor</span>
                 </p>
                 {/* in medium to larger screens */}
                 <p className='text-center font-zen font-black text-[9rem]
-                pt-20 tracking-[.6rem] cursor-pointer hidden md:block '>deisa homes</p>
+                pt-20 tracking-[.6rem] cursor-pointer hidden md:block
+                 '>home decor</p>
             </div>
             {/*copyright div  */}
             <div>
                 <p className='text-white/30  text-center py-3 font-mono'
-                > &copy;2026 - deisa homes. All rights reserved </p>
+                > &copy;2026 - home decor. All rights reserved </p>
             </div>
             
         </section>

@@ -9,7 +9,7 @@ const Thrilled = () => {
     <div>
         {/* thrilled to help you section */}
         <section id='thrilled'
-        className='min-h-screen h-auto bg-[url("/deisa21.webp")] bg-cover
+        className='min-h-screen h-auto bg-[url("/deisa4.webp")] bg-cover
         bg-center relative p-6 panel '>
             <div className='absolute inset-0  bg-gradient-to-b
             from-black via-black/40 to-black'></div>

@@ -45,7 +45,7 @@ const Contacts = () => {
                     <div className='flex items-center justify-start gap-x-2 py-2
                     px-2 py-1 '>
                         <MailIcon className='size-4 text-[burlywood]'/>
-                        <p>hello@deisahomes.com</p>
+                        <p>hello@homedecor.com</p>
                     </div>
                     {/* phone number */}
                     <div className='flex items-center justify-start gap-x-2 py-2

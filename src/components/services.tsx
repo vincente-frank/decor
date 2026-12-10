@@ -1,6 +1,7 @@
 
 
 import { BuildingComplexPlus, Component, House, Sofa } from 'lucide-react'
+import servicesImage from '../assets/images/deisa21.webp'
 
 const Services = () => {
 
@@ -40,7 +41,7 @@ const Services = () => {
             py-6 md:py-12 '>
                 {/* right div */}
                 <div className=' '>
-                    <img src='/public/deisa4.webp' alt=""
+                    <img src={servicesImage} alt="Interior design project"
                     className='rounded-[1rem] w-full object-cover
                     object-center aspect-square md:h-[22rem] ' />
                 </div>
